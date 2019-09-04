@@ -16,7 +16,7 @@ Everything is handled through the command line so it can be implemented into any
  **Syntax:** write path:_c:\folder_ "message"
 
 **start** - start a new log (clean old log file if there is one in the directory already) 
-** Syntax:** start path:_c:\folder_
+  **Syntax:** start path:_c:\folder_
 
 **clean** - delete old log file and directories
 ** Syntax:** clean path:_c:\folder_
